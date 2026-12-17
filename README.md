@@ -68,6 +68,15 @@ regenerate them is here: running the pipeline below recreates them.
   The archived case-study runs used SUMO v1.26; all revision runs use
   1.29.0, and no comparison mixes versions.
 
+### Tested environment
+
+All revision work was performed on **Linux**: Debian GNU/Linux
+("forky"/sid), kernel 7.3.8+deb14-amd64, x86-64, on a machine with an
+AMD Ryzen 5 3600 (6 cores, 12 logical processors) and 16 GB RAM, using
+Python 3.11.18 and SUMO 1.29.0. The pipeline caps concurrency at 10
+worker processes on this 12-processor machine. No other operating
+system was tested.
+
 ## Run the full simulation and reproduce the results
 
 Run from the repository root. Raw simulation products are written outside
