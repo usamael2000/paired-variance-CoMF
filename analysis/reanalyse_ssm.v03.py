@@ -342,9 +342,15 @@ def plot_event_value_distributions():
         beyond = int((v > hi).sum())
         ax.set_title(f"{metric} within display range: {total:,} encounters, "
                      f"{100 * beyond / total:.2f}% beyond limit")
-        # The annotation carries the unit of the measure it refers to.
-        ax.text(0.98, 0.96, f"recording threshold {recording[metric]:g} {unit}",
-                transform=ax.transAxes, ha="right", va="top", fontsize=8.5)
+        # The annotation carries the unit of the measure it refers to, on two
+        # lines, with an opaque background: the threshold line and the histogram
+        # bars were drawn over it, so in panel (c) the unit was read as hidden
+        # ("recording threshold 3"). Two lines shorten the text and the box keeps
+        # it legible over any bar height.
+        ax.text(0.98, 0.96, f"recording threshold\n{recording[metric]:g} {unit}",
+                transform=ax.transAxes, ha="right", va="top", fontsize=8.5,
+                linespacing=1.2,
+                bbox=dict(facecolor="white", edgecolor="none", alpha=0.9, pad=1.5))
         ax.text(0.015, 0.96, f"({panels[row * 2]})", transform=ax.transAxes,
                 ha="left", va="top", fontsize=11.0, fontweight="bold")
         polish_axis(ax)
