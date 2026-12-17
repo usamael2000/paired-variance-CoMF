@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+runs/
+cmp_validation/
+cmp_results/
+revision_tables_figures/
+analysis/outputs/

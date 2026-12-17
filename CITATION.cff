@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository in your research, please cite it using the metadata from this file."
+title: "Paired Variance Estimation for Simulation-Based Conflict Modification Factors under Common Random Numbers"
+authors:
+  - family-names: Shahdah
+    given-names: Usama Elrawy
+license: MIT
+repository-code: "https://github.com/usamael2000/paired-variance-CoMF"

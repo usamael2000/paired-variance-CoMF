@@ -1,0 +1,13 @@
+edge:E1
+edge:E2
+edge:E3
+edge:E4
+edge:E8
+edge:E9
+edge:-E1
+edge:-E2
+edge:-E3
+edge:-E4
+edge:-E8
+edge:-E9
+junction:J4
