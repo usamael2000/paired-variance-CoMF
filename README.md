@@ -212,3 +212,24 @@ m/s² (DRAC).
 ## License
 
 The code in this repository is released under the MIT License; see `LICENSE` for the full text.
+
+## Citation
+
+If you use this repository in your work, please cite it as (machine-readable metadata is in
+`CITATION.cff`):
+
+> Shahdah, U. E. (2026). *Paired Variance Estimation for Simulation-Based Conflict Modification
+> Factors under Common Random Numbers* (v1.0.0). Zenodo.
+> https://doi.org/10.5281/zenodo.25344324
+
+```bibtex
+@software{shahdah_paired_variance_2026,
+  author    = {Shahdah, Usama Elrawy},
+  title     = {Paired Variance Estimation for Simulation-Based Conflict Modification Factors under Common Random Numbers},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25344324},
+  url       = {https://github.com/usamael2000/paired-variance-CoMF}
+}
+```
